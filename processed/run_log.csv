@@ -117,3 +117,4 @@ session_date,run_slot,finished_utc,rows
 2026-11-30,primary,2026-12-01T00:27:49Z,50
 2026-12-02,primary,2026-12-02T08:10:58Z,50
 2026-12-02,backupA,2026-12-02T13:29:21Z,50
+2026-12-03,primary,2026-12-03T12:49:17Z,50
