@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-04T05:23:24+08:00",
+  "asof": "2026-12-04T18:57:25+08:00",
   "us_session_date": "2026-12-03",
   "components": {
     "SOX": {
@@ -18,14 +18,14 @@
       "symbol": "^GSPC"
     },
     "VIX": {
-      "close": 18.45,
-      "chg_pct": 0.38,
+      "close": 20.43,
+      "chg_pct": 10.67,
       "symbol": "^VIX"
     }
   },
-  "tilt_raw": 4.03,
+  "tilt_raw": 3.13,
   "regime_veto": false,
-  "L4": 0.403,
+  "L4": 0.313,
   "label": "Bullish",
   "contributors": 4
 }
