@@ -1,10 +1,10 @@
 {
-  "date": "20261202",
-  "tx_net_oi": -108075,
-  "tx_trust_net_oi": 104449,
-  "tx_dealer_net_oi": -4141,
-  "mtx_net_oi": 7733,
-  "mxf_net_oi": 8630,
+  "date": "20261204",
+  "tx_net_oi": -103586,
+  "tx_trust_net_oi": 101523,
+  "tx_dealer_net_oi": -1966,
+  "mtx_net_oi": 4935,
+  "mxf_net_oi": 12596,
   "basis": "TX_big_contract_only",
-  "asof": "2026-12-02T21:14:06+08:00"
+  "asof": "2026-12-05T02:59:45+08:00"
 }
