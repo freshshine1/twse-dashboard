@@ -1,0 +1,31 @@
+{
+  "asof": "2026-12-07T11:06:25+08:00",
+  "us_session_date": "2026-12-04",
+  "components": {
+    "SOX": {
+      "close": 9362.48,
+      "chg_pct": -6.4,
+      "symbol": "^SOX"
+    },
+    "TSM": {
+      "close": 358.41,
+      "chg_pct": -4.69,
+      "symbol": "TSM"
+    },
+    "GSPC": {
+      "close": 7297.07,
+      "chg_pct": -1.47,
+      "symbol": "^GSPC"
+    },
+    "VIX": {
+      "close": 21.67,
+      "chg_pct": 17.39,
+      "symbol": "^VIX"
+    }
+  },
+  "tilt_raw": -9.87,
+  "regime_veto": true,
+  "L4": -0.987,
+  "label": "Strong Bearish (veto)",
+  "contributors": 4
+}
