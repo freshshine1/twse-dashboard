@@ -1,31 +1,31 @@
 {
-  "asof": "2026-12-08T15:27:11+08:00",
-  "us_session_date": "2026-12-07",
+  "asof": "2026-12-09T14:31:02+08:00",
+  "us_session_date": "2026-12-08",
   "components": {
     "SOX": {
-      "close": 8991.85,
-      "chg_pct": -3.96,
+      "close": 8933.82,
+      "chg_pct": -0.65,
       "symbol": "^SOX"
     },
     "TSM": {
-      "close": 340.8,
-      "chg_pct": -4.91,
+      "close": 337.64,
+      "chg_pct": -0.93,
       "symbol": "TSM"
     },
     "GSPC": {
-      "close": 7222.54,
-      "chg_pct": -1.02,
+      "close": 7257.08,
+      "chg_pct": 0.48,
       "symbol": "^GSPC"
     },
     "VIX": {
-      "close": 23.26,
-      "chg_pct": 7.34,
+      "close": 21.83,
+      "chg_pct": -6.15,
       "symbol": "^VIX"
     }
   },
-  "tilt_raw": -7.91,
-  "regime_veto": true,
-  "L4": -0.791,
-  "label": "Strong Bearish (veto)",
+  "tilt_raw": -0.32,
+  "regime_veto": false,
+  "L4": -0.032,
+  "label": "Neutral",
   "contributors": 4
 }
