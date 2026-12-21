@@ -1,0 +1,31 @@
+{
+  "asof": "2026-12-21T08:58:27+08:00",
+  "us_session_date": "2026-12-18",
+  "components": {
+    "SOX": {
+      "close": 10194.41,
+      "chg_pct": 0.14,
+      "symbol": "^SOX"
+    },
+    "TSM": {
+      "close": 355.06,
+      "chg_pct": -0.56,
+      "symbol": "TSM"
+    },
+    "GSPC": {
+      "close": 7301.33,
+      "chg_pct": 1.46,
+      "symbol": "^GSPC"
+    },
+    "VIX": {
+      "close": 17.39,
+      "chg_pct": -14.67,
+      "symbol": "^VIX"
+    }
+  },
+  "tilt_raw": 1.18,
+  "regime_veto": false,
+  "L4": 0.118,
+  "label": "Neutral",
+  "contributors": 4
+}
