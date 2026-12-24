@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-23T14:24:37+08:00",
+  "asof": "2026-12-24T14:34:09+08:00",
   "source": "TWSE OpenAPI + main-site fallbacks",
   "thresholds": {
     "revenue_yoy_pct": -10.0
@@ -11,1802 +11,12 @@
     "flagged_total": 198
   },
   "by_ticker": {
-    "2889": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -46.0%",
-          "value": -46.04
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6177": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -17.0%",
-          "value": -16.99
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6552": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -44.6%",
-          "value": -44.57
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3021": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.7%",
-          "value": -12.68
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1229": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -17.6%",
-          "value": -17.56
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2630": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -38.2%",
-          "value": -38.24
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1470": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -26.9%",
-          "value": -26.89
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "9914": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.0%",
-          "value": -18.03
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "9940": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -22.7%",
-          "value": -22.71
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2524": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -26.4%",
-          "value": -26.44
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2329": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.9%",
-          "value": -10.93
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5531": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -32.3%",
-          "value": -32.31
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2237": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -78.4%",
-          "value": -78.38
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2102": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.1%",
-          "value": -31.11
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7812": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -42.6%",
-          "value": -42.64
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1219": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.1%",
-          "value": -19.11
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6668": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -11.7%",
-          "value": -11.74
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8105": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.9%",
-          "value": -10.87
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2812": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -34.6%",
-          "value": -34.6
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4582": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -20.1%",
-          "value": -20.08
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2020": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.7%",
-          "value": -13.67
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6719": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.3%",
-          "value": -19.27
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3593": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -23.7%",
-          "value": -23.71
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1529": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -11.3%",
-          "value": -11.26
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1417": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -24.5%",
-          "value": -24.48
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4306": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.4%",
-          "value": -10.43
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2851": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -29.0%",
-          "value": -28.96
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1475": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -30.0%",
-          "value": -30.02
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8499": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -14.4%",
-          "value": -14.42
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2243": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -42.1%",
-          "value": -42.13
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5525": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -74.3%",
-          "value": -74.31
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1618": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.5%",
-          "value": -13.46
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5484": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -45.6%",
-          "value": -45.57
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5522": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -68.9%",
-          "value": -68.9
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5222": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -55.8%",
-          "value": -55.81
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2838": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.0%",
-          "value": -12.97
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6698": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -27.3%",
-          "value": -27.29
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6873": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -70.2%",
-          "value": -70.15
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2458": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -54.7%",
-          "value": -54.66
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2548": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -90.3%",
-          "value": -90.31
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "9902": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -27.4%",
-          "value": -27.41
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1314": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -46.2%",
-          "value": -46.23
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8482": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -22.8%",
-          "value": -22.79
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1541": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -28.8%",
-          "value": -28.79
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2516": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -20.9%",
-          "value": -20.85
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3518": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -57.6%",
-          "value": -57.64
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4440": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.4%",
-          "value": -10.37
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "9943": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -14.0%",
-          "value": -14.03
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2514": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -20.6%",
-          "value": -20.61
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2883": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -75.4%",
-          "value": -75.37
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3049": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -74.1%",
-          "value": -74.08
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6405": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -93.3%",
-          "value": -93.33
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2354": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.7%",
-          "value": -12.72
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6695": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.5%",
-          "value": -10.51
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1539": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -27.6%",
-          "value": -27.59
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7760": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -24.2%",
-          "value": -24.23
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3437": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -53.4%",
-          "value": -53.41
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8039": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -16.7%",
-          "value": -16.68
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6133": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.4%",
-          "value": -13.45
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2204": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -25.7%",
-          "value": -25.69
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1515": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.7%",
-          "value": -18.68
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6794": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.1%",
-          "value": -19.11
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6994": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -72.5%",
-          "value": -72.48
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6541": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -57.5%",
-          "value": -57.45
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1445": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -11.9%",
-          "value": -11.87
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2601": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -57.6%",
-          "value": -57.57
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6283": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -35.0%",
-          "value": -35.05
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1218": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.8%",
-          "value": -31.79
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1432": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -38.6%",
-          "value": -38.62
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2498": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -23.8%",
-          "value": -23.81
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4956": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -28.4%",
-          "value": -28.42
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5203": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -17.5%",
-          "value": -17.5
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2836": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.4%",
-          "value": -13.36
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6715": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.9%",
-          "value": -19.91
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4438": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -11.1%",
-          "value": -11.12
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8476": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -61.8%",
-          "value": -61.84
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1467": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.6%",
-          "value": -12.58
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2107": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -47.8%",
-          "value": -47.75
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6235": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.4%",
-          "value": -18.45
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3447": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.6%",
-          "value": -31.64
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3346": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.0%",
-          "value": -12.97
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4142": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -42.0%",
-          "value": -41.95
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6550": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -25.8%",
-          "value": -25.79
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2642": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.2%",
-          "value": -19.17
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2881": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -71.1%",
-          "value": -71.06
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1441": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.3%",
-          "value": -18.32
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5244": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.8%",
-          "value": -13.77
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2331": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -43.5%",
-          "value": -43.5
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2908": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -17.5%",
-          "value": -17.46
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4441": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -15.9%",
-          "value": -15.94
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2820": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -24.4%",
-          "value": -24.38
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5534": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -75.8%",
-          "value": -75.81
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8443": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.4%",
-          "value": -31.44
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1463": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.2%",
-          "value": -10.15
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2891": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -37.9%",
-          "value": -37.85
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5283": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -14.6%",
-          "value": -14.62
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6951": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.1%",
-          "value": -18.09
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5215": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -30.7%",
-          "value": -30.67
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6477": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.2%",
-          "value": -13.22
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2239": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.2%",
-          "value": -13.19
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2385": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -21.6%",
-          "value": -21.64
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6854": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -83.5%",
-          "value": -83.47
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3018": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -22.3%",
-          "value": -22.34
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2038": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -11.4%",
-          "value": -11.44
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3535": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -94.4%",
-          "value": -94.36
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6901": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -3296.6%",
-          "value": -3296.59
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7740": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -47.7%",
-          "value": -47.74
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3545": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.7%",
-          "value": -12.71
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1235": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.9%",
-          "value": -18.93
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6272": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.5%",
-          "value": -10.53
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3092": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -50.5%",
-          "value": -50.54
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7689": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -22.2%",
-          "value": -22.24
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1453": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -41.5%",
-          "value": -41.53
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2482": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -26.4%",
-          "value": -26.36
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2845": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.1%",
-          "value": -12.13
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1418": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -97.3%",
-          "value": -97.35
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1438": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -85.6%",
-          "value": -85.63
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1533": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -54.7%",
-          "value": -54.7
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1535": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.9%",
-          "value": -12.93
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1437": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.1%",
-          "value": -18.12
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2427": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -16.4%",
-          "value": -16.36
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5269": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -44.4%",
-          "value": -44.42
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6753": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -41.6%",
-          "value": -41.57
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8940": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.9%",
-          "value": -31.91
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2915": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -37.0%",
-          "value": -36.97
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8367": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.9%",
-          "value": -12.93
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2348": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -23.3%",
-          "value": -23.31
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1454": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -14.1%",
-          "value": -14.14
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3011": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -37.7%",
-          "value": -37.67
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3686": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -40.4%",
-          "value": -40.42
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2536": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -99.3%",
-          "value": -99.3
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6443": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.5%",
-          "value": -31.51
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5906": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.1%",
-          "value": -13.14
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4994": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -30.3%",
-          "value": -30.28
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1466": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -39.6%",
-          "value": -39.59
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "8072": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -14.3%",
-          "value": -14.27
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3014": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.6%",
-          "value": -13.56
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2884": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -39.4%",
-          "value": -39.43
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7705": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.6%",
-          "value": -13.55
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2886": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.9%",
-          "value": -13.87
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1447": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -29.9%",
-          "value": -29.86
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3530": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -34.9%",
-          "value": -34.91
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1440": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.0%",
-          "value": -18.99
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3257": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -50.0%",
-          "value": -50.04
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4960": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -15.5%",
-          "value": -15.51
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7799": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -33.6%",
-          "value": -33.59
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2429": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -57.7%",
-          "value": -57.73
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "9945": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -19.5%",
-          "value": -19.5
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2887": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -54.9%",
-          "value": -54.91
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1468": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -29.8%",
-          "value": -29.8
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6209": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.7%",
-          "value": -10.72
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6164": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.1%",
-          "value": -10.06
-        }
-      ],
-      "l3_score": -0.3
-    },
     "4552": {
       "flags": [
         {
           "type": "revenue_yoy",
           "label": "營收 YoY -17.9%",
           "value": -17.9
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1459": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -42.0%",
-          "value": -42.03
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2314": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -78.0%",
-          "value": -77.95
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4999": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -38.1%",
-          "value": -38.12
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1109": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -16.0%",
-          "value": -16.0
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1522": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -10.9%",
-          "value": -10.93
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2231": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -17.1%",
-          "value": -17.11
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4942": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -31.6%",
-          "value": -31.64
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2371": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -25.7%",
-          "value": -25.67
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2911": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -14.8%",
-          "value": -14.85
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "3712": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -24.8%",
-          "value": -24.78
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "5284": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -24.2%",
-          "value": -24.25
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6467": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -100.0%",
-          "value": -100.0
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2882": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -73.8%",
-          "value": -73.85
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2501": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -47.4%",
-          "value": -47.41
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "1471": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -60.2%",
-          "value": -60.16
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6189": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -15.1%",
-          "value": -15.07
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6934": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -97.0%",
-          "value": -96.96
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "7749": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -11.4%",
-          "value": -11.45
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6906": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -21.9%",
-          "value": -21.94
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6919": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -100.0%",
-          "value": -100.0
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2254": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -40.1%",
-          "value": -40.07
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2485": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -23.5%",
-          "value": -23.48
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4414": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.4%",
-          "value": -12.4
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4764": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -13.3%",
-          "value": -13.29
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2509": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -23.8%",
-          "value": -23.75
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2849": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -12.7%",
-          "value": -12.74
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "2897": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -16.1%",
-          "value": -16.11
         }
       ],
       "l3_score": -0.3
@@ -1821,42 +31,12 @@
       ],
       "l3_score": -0.3
     },
-    "3321": {
+    "3049": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -15.9%",
-          "value": -15.86
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "6591": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -41.0%",
-          "value": -40.99
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "9934": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -18.7%",
-          "value": -18.72
-        }
-      ],
-      "l3_score": -0.3
-    },
-    "4564": {
-      "flags": [
-        {
-          "type": "revenue_yoy",
-          "label": "營收 YoY -34.9%",
-          "value": -34.9
+          "label": "營收 YoY -74.1%",
+          "value": -74.08
         }
       ],
       "l3_score": -0.3
@@ -1871,32 +51,72 @@
       ],
       "l3_score": -0.3
     },
-    "1808": {
+    "2231": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -38.7%",
-          "value": -38.69
+          "label": "營收 YoY -17.1%",
+          "value": -17.11
         }
       ],
       "l3_score": -0.3
     },
-    "2527": {
+    "4142": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -80.8%",
-          "value": -80.85
+          "label": "營收 YoY -42.0%",
+          "value": -41.95
         }
       ],
       "l3_score": -0.3
     },
-    "1512": {
+    "8367": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -16.2%",
-          "value": -16.18
+          "label": "營收 YoY -12.9%",
+          "value": -12.93
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "9902": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -27.4%",
+          "value": -27.41
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2915": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -37.0%",
+          "value": -36.97
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1471": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -60.2%",
+          "value": -60.16
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "9914": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.0%",
+          "value": -18.03
         }
       ],
       "l3_score": -0.3
@@ -1911,32 +131,162 @@
       ],
       "l3_score": -0.3
     },
-    "7835": {
+    "1467": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -15.0%",
-          "value": -15.0
+          "label": "營收 YoY -12.6%",
+          "value": -12.58
         }
       ],
       "l3_score": -0.3
     },
-    "3150": {
+    "2239": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -15.9%",
-          "value": -15.93
+          "label": "營收 YoY -13.2%",
+          "value": -13.19
         }
       ],
       "l3_score": -0.3
     },
-    "4164": {
+    "8482": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -11.1%",
-          "value": -11.06
+          "label": "營收 YoY -22.8%",
+          "value": -22.79
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2458": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -54.7%",
+          "value": -54.66
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2514": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -20.6%",
+          "value": -20.61
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4440": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.4%",
+          "value": -10.37
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "9934": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.7%",
+          "value": -18.72
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4582": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -20.1%",
+          "value": -20.08
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2427": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -16.4%",
+          "value": -16.36
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5484": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -45.6%",
+          "value": -45.57
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2891": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -37.9%",
+          "value": -37.85
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2911": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -14.8%",
+          "value": -14.85
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6550": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -25.8%",
+          "value": -25.79
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6994": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -72.5%",
+          "value": -72.48
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5525": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -74.3%",
+          "value": -74.31
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6443": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.5%",
+          "value": -31.51
         }
       ],
       "l3_score": -0.3
@@ -1951,22 +301,822 @@
       ],
       "l3_score": -0.3
     },
-    "6558": {
+    "1417": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -19.8%",
-          "value": -19.84
+          "label": "營收 YoY -24.5%",
+          "value": -24.48
         }
       ],
       "l3_score": -0.3
     },
-    "4930": {
+    "1219": {
       "flags": [
         {
           "type": "revenue_yoy",
-          "label": "營收 YoY -23.4%",
-          "value": -23.36
+          "label": "營收 YoY -19.1%",
+          "value": -19.11
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2845": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.1%",
+          "value": -12.13
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2498": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -23.8%",
+          "value": -23.81
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1468": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -29.8%",
+          "value": -29.8
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6854": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -83.5%",
+          "value": -83.47
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2331": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -43.5%",
+          "value": -43.5
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2851": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -29.0%",
+          "value": -28.96
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7812": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -42.6%",
+          "value": -42.64
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3257": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -50.0%",
+          "value": -50.04
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1454": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -14.1%",
+          "value": -14.14
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2371": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -25.7%",
+          "value": -25.67
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8940": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.9%",
+          "value": -31.91
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3518": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -57.6%",
+          "value": -57.64
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7705": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.6%",
+          "value": -13.55
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1512": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -16.2%",
+          "value": -16.18
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7740": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -47.7%",
+          "value": -47.74
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3150": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -15.9%",
+          "value": -15.93
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2314": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -78.0%",
+          "value": -77.95
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5215": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -30.7%",
+          "value": -30.67
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2849": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.7%",
+          "value": -12.74
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1445": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.9%",
+          "value": -11.87
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2254": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -40.1%",
+          "value": -40.07
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6934": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -97.0%",
+          "value": -96.96
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1515": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.7%",
+          "value": -18.68
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2509": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -23.8%",
+          "value": -23.75
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6467": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -100.0%",
+          "value": -100.0
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2237": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -78.4%",
+          "value": -78.38
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6695": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.5%",
+          "value": -10.51
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4999": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -38.1%",
+          "value": -38.12
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2889": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -46.0%",
+          "value": -46.04
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2385": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -21.6%",
+          "value": -21.64
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6283": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -35.0%",
+          "value": -35.05
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2838": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.0%",
+          "value": -12.97
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6719": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.3%",
+          "value": -19.27
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5269": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -44.4%",
+          "value": -44.42
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8443": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.4%",
+          "value": -31.44
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1229": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -17.6%",
+          "value": -17.56
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2897": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -16.1%",
+          "value": -16.11
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4564": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -34.9%",
+          "value": -34.9
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1535": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.9%",
+          "value": -12.93
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2204": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -25.7%",
+          "value": -25.69
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5534": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -75.8%",
+          "value": -75.81
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5531": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -32.3%",
+          "value": -32.31
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6209": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.7%",
+          "value": -10.72
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1463": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.2%",
+          "value": -10.15
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2527": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -80.8%",
+          "value": -80.85
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2630": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -38.2%",
+          "value": -38.24
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6405": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -93.3%",
+          "value": -93.33
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4438": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.1%",
+          "value": -11.12
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8039": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -16.7%",
+          "value": -16.68
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5244": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.8%",
+          "value": -13.77
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6541": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -57.5%",
+          "value": -57.45
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8105": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.9%",
+          "value": -10.87
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2354": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.7%",
+          "value": -12.72
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1470": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -26.9%",
+          "value": -26.89
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7760": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -24.2%",
+          "value": -24.23
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1539": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -27.6%",
+          "value": -27.59
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2548": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -90.3%",
+          "value": -90.31
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2485": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -23.5%",
+          "value": -23.48
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1438": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -85.6%",
+          "value": -85.63
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3535": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -94.4%",
+          "value": -94.36
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "9940": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -22.7%",
+          "value": -22.71
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6906": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -21.9%",
+          "value": -21.94
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1441": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.3%",
+          "value": -18.32
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2329": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.9%",
+          "value": -10.93
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2482": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -26.4%",
+          "value": -26.36
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6591": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -41.0%",
+          "value": -40.99
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1459": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -42.0%",
+          "value": -42.03
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2881": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -71.1%",
+          "value": -71.06
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "9945": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.5%",
+          "value": -19.5
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4960": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -15.5%",
+          "value": -15.51
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8499": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -14.4%",
+          "value": -14.42
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6901": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -3296.6%",
+          "value": -3296.59
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3346": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.0%",
+          "value": -12.97
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2102": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.1%",
+          "value": -31.11
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2883": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -75.4%",
+          "value": -75.37
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4994": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -30.3%",
+          "value": -30.28
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3321": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -15.9%",
+          "value": -15.86
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6919": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -100.0%",
+          "value": -100.0
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6189": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -15.1%",
+          "value": -15.07
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7749": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.4%",
+          "value": -11.45
         }
       ],
       "l3_score": -0.3
@@ -1981,12 +1131,862 @@
       ],
       "l3_score": -0.3
     },
+    "1447": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -29.9%",
+          "value": -29.86
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1432": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -38.6%",
+          "value": -38.62
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2601": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -57.6%",
+          "value": -57.57
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6552": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -44.6%",
+          "value": -44.57
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6477": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.2%",
+          "value": -13.22
+        }
+      ],
+      "l3_score": -0.3
+    },
     "2380": {
       "flags": [
         {
           "type": "revenue_yoy",
           "label": "營收 YoY -34.2%",
           "value": -34.21
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3593": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -23.7%",
+          "value": -23.71
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2020": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.7%",
+          "value": -13.67
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2908": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -17.5%",
+          "value": -17.46
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6177": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -17.0%",
+          "value": -16.99
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3021": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.7%",
+          "value": -12.68
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6873": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -70.2%",
+          "value": -70.15
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3437": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -53.4%",
+          "value": -53.41
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4164": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.1%",
+          "value": -11.06
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5283": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -14.6%",
+          "value": -14.62
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8072": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -14.3%",
+          "value": -14.27
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6558": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.8%",
+          "value": -19.84
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6753": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -41.6%",
+          "value": -41.57
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6668": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.7%",
+          "value": -11.74
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4956": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -28.4%",
+          "value": -28.42
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3712": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -24.8%",
+          "value": -24.78
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6272": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.5%",
+          "value": -10.53
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1314": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -46.2%",
+          "value": -46.23
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2038": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.4%",
+          "value": -11.44
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3011": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -37.7%",
+          "value": -37.67
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2812": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -34.6%",
+          "value": -34.6
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1235": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.9%",
+          "value": -18.93
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2524": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -26.4%",
+          "value": -26.44
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1541": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -28.8%",
+          "value": -28.79
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2429": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -57.7%",
+          "value": -57.73
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2887": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -54.9%",
+          "value": -54.91
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6951": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.1%",
+          "value": -18.09
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5522": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -68.9%",
+          "value": -68.9
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1522": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.9%",
+          "value": -10.93
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4942": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.6%",
+          "value": -31.64
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6133": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.4%",
+          "value": -13.45
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2501": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -47.4%",
+          "value": -47.41
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2243": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -42.1%",
+          "value": -42.13
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2348": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -23.3%",
+          "value": -23.31
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1466": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -39.6%",
+          "value": -39.59
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1475": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -30.0%",
+          "value": -30.02
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3092": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -50.5%",
+          "value": -50.54
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4414": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.4%",
+          "value": -12.4
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "8476": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -61.8%",
+          "value": -61.84
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "9943": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -14.0%",
+          "value": -14.03
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1418": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -97.3%",
+          "value": -97.35
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4930": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -23.4%",
+          "value": -23.36
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7835": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -15.0%",
+          "value": -15.0
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3018": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -22.3%",
+          "value": -22.34
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6715": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.9%",
+          "value": -19.91
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2884": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -39.4%",
+          "value": -39.43
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2820": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -24.4%",
+          "value": -24.38
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1453": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -41.5%",
+          "value": -41.53
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3447": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.6%",
+          "value": -31.64
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2886": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.9%",
+          "value": -13.87
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4306": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.4%",
+          "value": -10.43
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4441": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -15.9%",
+          "value": -15.94
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "4764": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.3%",
+          "value": -13.29
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5222": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -55.8%",
+          "value": -55.81
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6794": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.1%",
+          "value": -19.11
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2882": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -73.8%",
+          "value": -73.85
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5284": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -24.2%",
+          "value": -24.25
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7799": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -33.6%",
+          "value": -33.59
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5906": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.1%",
+          "value": -13.14
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1533": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -54.7%",
+          "value": -54.7
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2516": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -20.9%",
+          "value": -20.85
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3686": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -40.4%",
+          "value": -40.42
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6698": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -27.3%",
+          "value": -27.29
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3545": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -12.7%",
+          "value": -12.71
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6235": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.4%",
+          "value": -18.45
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "7689": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -22.2%",
+          "value": -22.24
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1218": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -31.8%",
+          "value": -31.79
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1440": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.0%",
+          "value": -18.99
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2107": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -47.8%",
+          "value": -47.75
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1618": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.5%",
+          "value": -13.46
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3014": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.6%",
+          "value": -13.56
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1109": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -16.0%",
+          "value": -16.0
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2536": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -99.3%",
+          "value": -99.3
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "3530": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -34.9%",
+          "value": -34.91
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "6164": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -10.1%",
+          "value": -10.06
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1529": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -11.3%",
+          "value": -11.26
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2642": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -19.2%",
+          "value": -19.17
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "2836": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -13.4%",
+          "value": -13.36
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "5203": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -17.5%",
+          "value": -17.5
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1437": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -18.1%",
+          "value": -18.12
+        }
+      ],
+      "l3_score": -0.3
+    },
+    "1808": {
+      "flags": [
+        {
+          "type": "revenue_yoy",
+          "label": "營收 YoY -38.7%",
+          "value": -38.69
         }
       ],
       "l3_score": -0.3
