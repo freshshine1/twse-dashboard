@@ -1,31 +1,31 @@
 {
-  "asof": "2026-12-30T10:31:00+08:00",
-  "us_session_date": "2026-12-29",
+  "asof": "2026-12-31T10:18:02+08:00",
+  "us_session_date": "2026-12-30",
   "components": {
     "SOX": {
-      "close": 9634.8,
-      "chg_pct": -1.94,
+      "close": 9491.35,
+      "chg_pct": -1.49,
       "symbol": "^SOX"
     },
     "TSM": {
-      "close": 348.03,
-      "chg_pct": -0.02,
+      "close": 342.59,
+      "chg_pct": -1.56,
       "symbol": "TSM"
     },
     "GSPC": {
-      "close": 7393.4,
-      "chg_pct": -0.34,
+      "close": 7331.44,
+      "chg_pct": -0.84,
       "symbol": "^GSPC"
     },
     "VIX": {
-      "close": 15.55,
-      "chg_pct": 0.78,
+      "close": 16.82,
+      "chg_pct": 8.17,
       "symbol": "^VIX"
     }
   },
-  "tilt_raw": -1.7,
+  "tilt_raw": -3.54,
   "regime_veto": false,
-  "L4": -0.17,
-  "label": "Neutral",
+  "L4": -0.354,
+  "label": "Bearish",
   "contributors": 4
 }
